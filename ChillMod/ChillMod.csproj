@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Product>Lavriko ChillMod</Product>
+    <Authors>bird_egop</Authors>
+    <Copyright>Copyright © bird_egop 2026</Copyright>
+    <AssemblyTitle>ChillMod</AssemblyTitle>
+    <Description>Stay chill or die.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+  </ItemGroup>
+</Project>
